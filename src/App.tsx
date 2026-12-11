@@ -12,12 +12,12 @@ import ProfessionalFooter from './components/professional/Footer'
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#090a0f] text-zinc-100 selection:bg-zinc-800 selection:text-white font-sans antialiased relative">
-      {/* Subtle modern developer ambient background glow */}
-      <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-linear-grid opacity-60">
-        <div className="absolute -top-[10%] left-1/2 -translate-x-1/2 w-[1000px] h-[600px] bg-[radial-gradient(ellipse_at_top,rgba(167,139,250,0.08),transparent_70%)]" />
-        <div className="absolute top-[40%] right-[-100px] w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(56,189,248,0.04),transparent_70%)]" />
-        <div className="absolute bottom-[10%] left-[-100px] w-[600px] h-[600px] bg-[radial-gradient(circle,rgba(52,211,153,0.04),transparent_70%)]" />
+    <div className="min-h-screen bg-[#070812] text-zinc-100 selection:bg-violet-500/30 selection:text-white font-sans antialiased relative">
+      {/* Rich Midnight Aurora ambient mesh + dot matrix */}
+      <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-linear-grid">
+        <div className="absolute -top-[16%] left-[15%] w-[900px] h-[620px] bg-[radial-gradient(ellipse_at_center,rgba(124,58,237,0.32),rgba(79,70,229,0.12)_50%,transparent_72%)]" />
+        <div className="absolute top-[5%] right-[-10%] w-[750px] h-[650px] bg-[radial-gradient(circle,rgba(14,165,233,0.22),transparent_65%)]" />
+        <div className="absolute bottom-[5%] left-[-12%] w-[750px] h-[650px] bg-[radial-gradient(circle,rgba(16,185,129,0.16),transparent_65%)]" />
       </div>
 
       <div className="relative z-10">

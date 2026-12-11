@@ -6,6 +6,7 @@ import {
   FaPhoneAlt,
   FaCheckCircle,
   FaAward,
+  FaCalendarCheck,
 } from 'react-icons/fa'
 
 export default function ProfessionalHero() {
@@ -17,24 +18,24 @@ export default function ProfessionalHero() {
           {/* Left Column: Text & Executive Information (Span 7) */}
           <div className="lg:col-span-7 space-y-6">
             {/* Availability Badge */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-mono shadow-[0_0_15px_rgba(16,185,129,0.15)]">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-500/15 border border-violet-400/35 text-violet-200 text-xs font-mono shadow-[0_0_24px_rgba(139,92,246,0.22)]">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>Available for Senior Python & Backend Roles</span>
+              <span>Available for Python Backend Engineer Roles</span>
             </div>
 
             {/* Name & Title */}
             <div>
-              <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight leading-[1.08] mb-2 font-sans">
+              <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-linear-heading tracking-tight leading-[1.06] mb-3 font-sans">
                 Sammed Patil
               </h1>
-              <p className="text-xl sm:text-2xl font-mono text-zinc-300 font-medium">
-                Senior Python / Backend Engineer
+              <p className="text-xl sm:text-2xl font-mono font-semibold text-linear-accent">
+                Python Backend Engineer
               </p>
             </div>
 
-            {/* Profile Summary directly from Updated Resume */}
+            {/* Profile Summary aligned with Updated Resume */}
             <p className="text-base sm:text-lg text-zinc-300 leading-relaxed font-sans">
-              Backend Engineer with <strong className="text-white font-semibold">4+ years of experience</strong> designing, scaling, and deploying resilient web architectures and microservices using <strong className="text-white font-mono">Python, Django, DRF, PostgreSQL, and AWS</strong>. AWS Certified Solutions Architect with proven end-to-end ownership in API design, asynchronous processing (<strong className="text-cyan-400 font-mono">Celery/Redis</strong>), ORM query optimization (dropping p99 latency from <strong className="text-emerald-400 font-mono">1.2s to &lt;180ms</strong>), secure authentication (<strong className="text-zinc-200">JWT/RBAC</strong>), and containerized CI/CD deployments. Experienced in integrating <strong className="text-purple-300">GenAI/RAG pipelines</strong>, OpenAI APIs, and payment gateways into high-availability production environments.
+              Python Backend Engineer with <strong className="text-white font-semibold">4.5+ years of experience</strong> building, scaling, and optimizing production backend systems using <strong className="text-white font-mono">Python, Django, DRF, FastAPI, PostgreSQL, and AWS</strong>. Experienced in REST API architecture, asynchronous task queues (<strong className="text-cyan-400 font-mono">Celery & Redis</strong>), ORM query & index optimization, Razorpay payment webhooks, and <strong className="text-zinc-200">JWT/OAuth2/RBAC</strong> security. Hands-on in <strong className="text-purple-300">Generative AI & LLM engineering</strong>—integrating <strong className="text-purple-300">OpenAI & Google Gemini APIs, RAG pipelines, embeddings, vector databases, and AI agent workflows</strong>.
             </p>
 
             {/* Contact Coordinates Meta */}
@@ -64,12 +65,22 @@ export default function ProfessionalHero() {
             {/* CTA Buttons */}
             <div className="flex flex-wrap items-center gap-3 pt-2">
               <a
+                href="https://cal.com/sammed-patil-q8wwwl/30min"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 hover:brightness-110 text-zinc-950 font-bold font-mono text-xs sm:text-sm transition-all shadow-[0_6px_24px_rgba(16,185,129,0.3)]"
+              >
+                <FaCalendarCheck className="text-xs" />
+                <span>Book a Call (30 min)</span>
+              </a>
+
+              <a
                 href="/Sammed_Patil_Resume.pdf"
                 download="Sammed_Patil_Resume.pdf"
                 className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white text-zinc-950 hover:bg-zinc-100 font-semibold font-mono text-xs sm:text-sm transition-all shadow-[0_4px_16px_rgba(255,255,255,0.1)] hover:shadow-[0_6px_20px_rgba(255,255,255,0.2)]"
               >
                 <FaDownload className="text-xs text-zinc-700" />
-                <span>Download Official Resume (PDF)</span>
+                <span>Download Resume (PDF)</span>
               </a>
 
               <a
@@ -79,24 +90,18 @@ export default function ProfessionalHero() {
                 <span>View Experience</span>
                 <FaArrowRight className="text-xs text-zinc-400" />
               </a>
-
-              <a
-                href="#contact"
-                className="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-transparent hover:bg-zinc-900/60 border border-white/[0.08] text-zinc-400 hover:text-white font-mono text-xs sm:text-sm transition-all"
-              >
-                <span>Contact Directly</span>
-              </a>
             </div>
           </div>
 
           {/* Right Column: Prominent Portfolio Portrait (Span 5) */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative w-full max-w-[340px] sm:max-w-[380px]">
-              {/* Outer Glow Backlight */}
-              <div className="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-purple-500/20 via-blue-500/10 to-emerald-500/20 blur-2xl opacity-75 group-hover:opacity-100 transition duration-500 pointer-events-none" />
+              {/* Aurora Outer Glow Backlight */}
+              <div className="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-violet-500/35 via-cyan-400/20 to-emerald-400/35 blur-2xl opacity-85 pointer-events-none" />
 
-              {/* Main Portrait Card */}
-              <div className="relative rounded-3xl border border-white/15 bg-zinc-900 shadow-2xl overflow-hidden group">
+              {/* Aurora Gradient Ring + Main Portrait Card */}
+              <div className="relative p-[1.5px] rounded-3xl bg-gradient-to-tr from-violet-400/60 via-cyan-400/40 to-emerald-400/60 shadow-2xl group">
+                <div className="rounded-[22px] bg-[#0b0e1e] overflow-hidden">
                 {/* Large Profile Image */}
                 <div className="aspect-[4/5] w-full overflow-hidden bg-zinc-950 relative">
                   <img
@@ -131,7 +136,7 @@ export default function ProfessionalHero() {
                       <div>
                         <div className="text-sm font-bold text-white font-sans">Sammed Patil</div>
                         <div className="text-[11px] font-mono text-zinc-300">
-                          Senior Backend & AI Engineer
+                          Python Backend Engineer
                         </div>
                       </div>
                       <span className="flex items-center gap-1.5 text-[10px] font-mono text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-2 py-0.5 rounded-full">
@@ -140,41 +145,42 @@ export default function ProfessionalHero() {
                       </span>
                     </div>
 
-                    <div className="flex items-center gap-2 mt-2 pt-2 border-t border-white/10 text-[10px] font-mono text-zinc-400">
+                    <div className="flex items-center gap-2 mt-2 pt-2 border-t border-white/10 text-[10px] font-mono text-zinc-300">
                       <FaAward className="text-amber-400 text-xs" />
                       <span>AWS Certified Solutions Architect (SAA-C03)</span>
                     </div>
                   </div>
+                </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Key Engineering Benchmarks from Resume */}
+        {/* Key Engineering Highlights */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 pt-8 border-t border-white/[0.08]">
-          <div className="p-4 rounded-2xl linear-card">
-            <div className="text-2xl sm:text-3xl font-extrabold font-mono text-white">4+ Years</div>
-            <div className="text-xs font-semibold text-zinc-300 mt-1">Backend Experience</div>
-            <div className="text-[11px] text-zinc-500 font-mono mt-0.5">Python • Django • DRF • AWS</div>
+          <div className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-purple-400/60">
+            <div className="text-2xl sm:text-3xl font-extrabold font-mono text-white">4.5+ Years</div>
+            <div className="text-xs font-semibold text-zinc-200 mt-1">Backend Engineering</div>
+            <div className="text-[11px] text-zinc-400 font-mono mt-0.5">Python • Django • DRF • FastAPI</div>
           </div>
 
-          <div className="p-4 rounded-2xl linear-card">
-            <div className="text-2xl sm:text-3xl font-extrabold font-mono text-emerald-400">&lt;180ms</div>
-            <div className="text-xs font-semibold text-zinc-300 mt-1">p99 Response Time</div>
-            <div className="text-[11px] text-zinc-500 font-mono mt-0.5">Tuned from 1.2s via ORM/Indexes</div>
+          <div className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-pink-400/60">
+            <div className="text-2xl sm:text-3xl font-extrabold font-mono text-purple-300">GenAI & LLM</div>
+            <div className="text-xs font-semibold text-zinc-200 mt-1">RAG & AI Workflows</div>
+            <div className="text-[11px] text-zinc-400 font-mono mt-0.5">OpenAI • Gemini • Vector DBs</div>
           </div>
 
-          <div className="p-4 rounded-2xl linear-card">
-            <div className="text-2xl sm:text-3xl font-extrabold font-mono text-cyan-400">-40%</div>
-            <div className="text-xs font-semibold text-zinc-300 mt-1">Main-Thread Latency</div>
-            <div className="text-[11px] text-zinc-500 font-mono mt-0.5">Celery/Redis queue offloading</div>
+          <div className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-cyan-400/60">
+            <div className="text-2xl sm:text-3xl font-extrabold font-mono text-cyan-300">Async & Scale</div>
+            <div className="text-xs font-semibold text-zinc-200 mt-1">Distributed Task Queues</div>
+            <div className="text-[11px] text-zinc-400 font-mono mt-0.5">Celery • Redis • ORM Indexing</div>
           </div>
 
-          <div className="p-4 rounded-2xl linear-card">
-            <div className="text-2xl sm:text-3xl font-extrabold font-mono text-purple-400">99.9%</div>
-            <div className="text-xs font-semibold text-zinc-300 mt-1">Production Uptime</div>
-            <div className="text-[11px] text-zinc-500 font-mono mt-0.5">AWS EC2/S3 • Docker • CI/CD</div>
+          <div className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-emerald-400/60">
+            <div className="text-2xl sm:text-3xl font-extrabold font-mono text-emerald-300">AWS & Docker</div>
+            <div className="text-xs font-semibold text-zinc-200 mt-1">Cloud & CI/CD Delivery</div>
+            <div className="text-[11px] text-zinc-400 font-mono mt-0.5">EC2/S3 • Nginx • Gunicorn</div>
           </div>
         </div>
       </div>

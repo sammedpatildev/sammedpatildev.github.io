@@ -11,96 +11,86 @@ interface ProjectItem {
 
 const PROJECTS_DATA: ProjectItem[] = [
   {
-    title: 'AI Agent & RAG Pipeline Suite',
-    category: 'GenAI & Autonomous Agent Automation',
-    company: 'Independent AI Project',
+    title: 'GenAI & RAG Integration Workflows',
+    category: 'Applied GenAI, LLM APIs & Semantic Search',
+    company: 'GenAI & LLM Foundations',
     highlights: [
-      'Engineered custom Retrieval-Augmented Generation (RAG) pipelines using OpenAI APIs to query unstructured documents and return contextualized answers.',
-      'Built autonomous AI Agents using LangGraph and Model Context Protocol (MCP) concepts to perform multi-step decision workflows and automated actions.',
-      'Integrated n8n workflow automation to connect custom backend APIs with LLM processing queues.',
+      'Integrated OpenAI and Google Gemini APIs into Python backend services to power AI-assisted application features.',
+      'Applied prompt engineering, text embeddings, and Retrieval-Augmented Generation (RAG) for document-based Q&A workflows.',
+      'Explored vector databases, semantic search, and stateful LangGraph agent concepts for multi-step AI tasks.',
     ],
-    stack: ['Python', 'OpenAI API', 'LangGraph', 'RAG', 'Vector Databases', 'FastAPI / Django', 'n8n', 'MCP'],
+    stack: ['Python', 'OpenAI API', 'Google Gemini API', 'RAG', 'Embeddings', 'Vector Databases', 'LangGraph', 'FastAPI / DRF'],
     githubUrl: 'https://github.com/sammedpatildev',
   },
   {
     title: 'RoninFC Combat Sports Platform',
-    category: 'Athlete Management & Tournament Systems',
+    category: 'Backend Architecture, Payments & OAuth2/JWT',
     company: 'AimedAt Solutions PVT LTD',
     highlights: [
-      'Served as Primary Backend Owner leading platform design from initial requirements to production deployment.',
-      'Engineered REST APIs for athlete onboarding, coach management, event registration, and automated tournament scheduling.',
-      'Integrated Razorpay payment gateway with webhook handlers for subscriptions and media management using AWS S3.',
+      'Took primary backend ownership for athlete onboarding, coach management, event registration, and tournament scheduling REST APIs.',
+      'Integrated Razorpay payment processing and webhook handlers for subscription workflows, plus AWS S3-based media management.',
+      'Implemented OAuth2/JWT authentication securing REST APIs with token-based access control.',
     ],
-    stack: ['Python', 'Django', 'DRF', 'PostgreSQL', 'Celery', 'Redis', 'AWS S3', 'Razorpay'],
+    stack: ['Python', 'Django', 'DRF', 'PostgreSQL', 'OAuth2 / JWT', 'AWS S3', 'Razorpay'],
     githubUrl: 'https://github.com/sammedpatildev',
   },
   {
-    title: 'MHealth Maternal Platform',
-    category: 'Healthcare & Clinical Nutrition Recommendations',
+    title: 'MHealth Healthcare Management Platform',
+    category: 'Healthcare Backend APIs & AI Integration',
     company: 'AimedAt Solutions PVT LTD',
     highlights: [
-      'Designed healthcare APIs for doctor-patient scheduling, medical metric tracking, and lab report processing.',
-      'Developed custom algorithm workflows for personalized dynamic diet recommendations.',
-      'Built automated reminder task queues using Celery & Redis to alert patients and doctors.',
+      'Developed backend APIs for doctor-patient scheduling, healthcare metrics, and laboratory report workflows.',
+      'Implemented business logic for personalized diet recommendation workflows and healthcare-related AI integration workflows.',
+      'Used Celery and Redis for automated reminders and asynchronous background processing.',
     ],
-    stack: ['Python', 'Django', 'DRF', 'FastAPI', 'PostgreSQL', 'Celery', 'Redis', 'Twilio'],
-    githubUrl: 'https://github.com/sammedpatildev',
-  },
-  {
-    title: 'CMDC Cloud Hosting & Domain Reseller Platform',
-    category: 'Cloud Services & Provisioning Queues',
-    company: 'AimedAt Solutions PVT LTD',
-    highlights: [
-      'Developed domain management and cloud hosting backend services.',
-      'Refactored Django serializers and optimized ORM relationships to improve API throughput.',
-      'Built background job queues using Celery for automated domain DNS provisioning.',
-    ],
-    stack: ['Python', 'Django', 'DRF', 'PostgreSQL', 'Celery', 'Redis', 'Docker', 'Nginx'],
+    stack: ['Python', 'Django', 'DRF', 'FastAPI', 'PostgreSQL', 'Celery', 'Redis', 'AI Workflows'],
     githubUrl: 'https://github.com/sammedpatildev',
   },
   {
     title: 'Indina E-Commerce Platform',
-    category: 'Storefront Microservices & Checkout Workflows',
+    category: 'Backend Commerce APIs & Resilient Integrations',
     company: 'AimedAt Solutions PVT LTD',
     highlights: [
-      'Built backend microservices for product catalogs, user carts, order execution, and checkout flows.',
-      'Configured secure authentication APIs (JWT, OTP, RBAC) and third-party payment gateways.',
-      'Ensured ACID compliance and prevented inventory race conditions during concurrent checkouts.',
+      'Developed backend functionality for product catalogs, carts, orders, and checkout workflows using PostgreSQL, Redis, and Django ORM.',
+      'Implemented authentication and authorization using JWT, OTP, and role-based permissions.',
+      'Implemented retries for external service calls, lowering transient failure rates and enabling reliable catalog and order integrations.',
     ],
-    stack: ['Python', 'Django', 'DRF', 'PostgreSQL', 'Redis', 'JWT', 'RBAC', 'Razorpay'],
+    stack: ['Python', 'Django', 'DRF', 'PostgreSQL', 'Redis', 'JWT / OTP / RBAC', 'Retries'],
     githubUrl: 'https://github.com/sammedpatildev',
   },
   {
-    title: 'Service Marketplace Web Application',
-    category: 'Mobile-First Frontend Platform',
-    company: 'KMA Labs',
+    title: 'CMDC Cloud Hosting & Domain Reseller Platform',
+    category: 'Cloud Provisioning, Celery & Serializer Validation',
+    company: 'AimedAt Solutions PVT LTD',
     highlights: [
-      'Developed a mobile-first, responsive service marketplace web application using React.js, HTML5, and CSS3, increasing mobile user engagement by 25%.',
-      'Built reusable UI components and integrated state management with backend RESTful APIs for dynamic data fetching.',
-      'Optimized cross-browser compatibility, bundle sizes, and performance metrics to achieve top-tier Lighthouse audit scores.',
+      'Developed and maintained backend services for domain and cloud-hosting management, refactoring Django serializers and optimizing ORM relationships.',
+      'Implemented Celery background jobs for automated domain provisioning.',
+      'Built robust schema validation in Django serializers to prevent malformed provisioning requests and reduce provisioning errors.',
     ],
-    stack: ['React.js', 'JavaScript', 'HTML5', 'CSS3', 'REST APIs', 'Git'],
+    stack: ['Python', 'Django', 'DRF', 'PostgreSQL', 'Celery', 'Redis', 'Docker', 'Nginx'],
     githubUrl: 'https://github.com/sammedpatildev',
   },
 ]
 
 export default function ProfessionalProjects() {
   return (
-    <section id="projects" className="py-16 md:py-24 border-b border-zinc-800/60">
+    <section id="projects" className="py-16 md:py-24 border-b border-white/[0.06]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex items-center gap-3 mb-10">
           <span className="font-mono text-xs text-zinc-500 uppercase tracking-widest">
-            03. Systems & Engineering Projects
+            04. Systems & Engineering Projects
           </span>
-          <div className="h-[1px] flex-1 bg-zinc-800" />
+          <div className="h-[1px] flex-1 bg-white/[0.08]" />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {PROJECTS_DATA.map((proj) => (
+          {PROJECTS_DATA.map((proj, index) => (
             <div
               key={proj.title}
-              className="p-6 sm:p-7 rounded-2xl bg-zinc-900/40 border border-zinc-800 flex flex-col justify-between hover:border-zinc-700 transition-colors"
+              className={`p-6 sm:p-7 rounded-2xl linear-card flex flex-col justify-between ${
+                index === 0 ? 'md:col-span-2 border-t-2 border-t-purple-400/60' : 'border-t border-t-white/10'
+              }`}
             >
               <div>
                 {/* Header Meta */}

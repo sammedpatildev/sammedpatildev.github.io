@@ -1,19 +1,20 @@
-import { FaFilePdf, FaDownload, FaExternalLinkAlt, FaAward, FaBriefcase, FaGraduationCap } from 'react-icons/fa'
+import { FaFilePdf, FaDownload, FaExternalLinkAlt, FaAward, FaBriefcase, FaGraduationCap, FaCalendarCheck } from 'react-icons/fa'
 
 export default function ProfessionalResumeCenter() {
   return (
-    <section id="resume" className="py-16 md:py-24 border-b border-zinc-800/60">
+    <section id="resume" className="py-16 md:py-24 border-b border-white/[0.06]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex items-center gap-3 mb-10">
           <span className="font-mono text-xs text-zinc-500 uppercase tracking-widest">
-            06. Official Resume
+            07. Official Resume
           </span>
-          <div className="h-[1px] flex-1 bg-zinc-800" />
+          <div className="h-[1px] flex-1 bg-white/[0.08]" />
         </div>
 
-        <div className="bg-zinc-900/40 border border-zinc-800 rounded-3xl p-6 sm:p-10 relative overflow-hidden">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div className="linear-card rounded-3xl p-6 sm:p-10 relative overflow-hidden border-t-2 border-t-purple-400/50">
+          <div className="absolute -top-24 -right-24 w-72 h-72 bg-purple-500/10 rounded-full blur-3xl pointer-events-none" />
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
             {/* Left Content (Span 7) */}
             <div className="lg:col-span-7 space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-xs font-mono text-emerald-400">
@@ -22,52 +23,62 @@ export default function ProfessionalResumeCenter() {
               </div>
 
               <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-                Sammed Patil — Senior Python / Backend Engineer
+                Sammed Patil — Python Backend Engineer
               </h2>
 
               <p className="text-sm text-zinc-300 leading-relaxed">
-                Download the complete, official 2-page curriculum vitae covering 4+ years of backend microservices, AWS cloud architecture, asynchronous Celery task queues, database tuning benchmarks, and generative AI agent pipelines.
+                Download the latest 2-page ATS-ready resume covering 4.5+ years of Python, Django, DRF, FastAPI, PostgreSQL, Celery/Redis, AWS deployments, and Generative AI / LLM (OpenAI, Google Gemini, RAG, vector databases) experience.
               </p>
 
               {/* Verified Checklist */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2 text-xs font-mono text-zinc-300">
-                <div className="flex items-center gap-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-2 text-xs font-mono text-zinc-300">
+                <div className="flex items-center gap-2 whitespace-nowrap">
                   <FaBriefcase className="text-purple-400 flex-shrink-0" />
-                  <span>AimedAt Solutions (03/2022 – Present)</span>
+                  <span>AimedAt Solutions (03/2022–Present)</span>
                 </div>
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2 whitespace-nowrap">
                   <FaBriefcase className="text-cyan-400 flex-shrink-0" />
-                  <span>KMA Labs (11/2024 – 03/2025)</span>
+                  <span>4.5+ Years Backend & GenAI/LLM</span>
                 </div>
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2 whitespace-nowrap">
                   <FaAward className="text-amber-400 flex-shrink-0" />
-                  <span>AWS Certified Solutions Architect (SAA-C03)</span>
+                  <span>AWS SAA-C03, CLF-C02 & LangGraph</span>
                 </div>
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2 whitespace-nowrap">
                   <FaGraduationCap className="text-emerald-400 flex-shrink-0" />
                   <span>MCA (10/2021) • BCA (05/2019)</span>
                 </div>
               </div>
 
               {/* Action Buttons */}
-              <div className="pt-4 flex flex-wrap items-center gap-3">
+              <div className="pt-4 flex flex-wrap items-center gap-2.5">
                 <a
                   href="/Sammed_Patil_Resume.pdf"
                   download="Sammed_Patil_Resume.pdf"
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-zinc-100 hover:bg-white text-zinc-950 font-mono text-xs sm:text-sm font-bold transition-all shadow-md"
+                  className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-zinc-100 hover:bg-white text-zinc-950 font-mono text-xs font-bold whitespace-nowrap transition-all shadow-md"
                 >
                   <FaDownload className="text-xs text-zinc-700" />
-                  <span>Download Resume (PDF)</span>
+                  <span>Download PDF</span>
                 </a>
 
                 <a
                   href="/Sammed_Patil_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 hover:text-white font-mono text-xs sm:text-sm transition-colors border border-zinc-700"
+                  className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 hover:text-white font-mono text-xs whitespace-nowrap transition-colors border border-zinc-700"
                 >
-                  <span>Open in Browser</span>
-                  <FaExternalLinkAlt className="text-xs" />
+                  <span>View in Browser</span>
+                  <FaExternalLinkAlt className="text-[11px]" />
+                </a>
+
+                <a
+                  href="https://cal.com/sammed-patil-q8wwwl/30min"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 font-mono text-xs font-semibold whitespace-nowrap transition-colors border border-emerald-500/30"
+                >
+                  <FaCalendarCheck className="text-xs text-emerald-400" />
+                  <span>Book a Call (30m)</span>
                 </a>
               </div>
             </div>

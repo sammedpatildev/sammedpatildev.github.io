@@ -7,14 +7,16 @@ import {
   FaMapMarkerAlt,
   FaCopy,
   FaCheck,
-  FaPaperPlane,
+  FaCalendarCheck,
+  FaExternalLinkAlt,
+  FaDownload,
+  FaClock,
+  FaVideo,
 } from 'react-icons/fa'
 
 export default function ProfessionalContact() {
   const [copiedEmail, setCopiedEmail] = useState(false)
   const [copiedPhone, setCopiedPhone] = useState(false)
-  const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' })
-  const [sent, setSent] = useState(false)
 
   const handleCopy = (text: string, type: 'email' | 'phone') => {
     navigator.clipboard.writeText(text)
@@ -27,58 +29,47 @@ export default function ProfessionalContact() {
     }
   }
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
-    if (!formData.name || !formData.email || !formData.message) return
-    setSent(true)
-
-    const subject = encodeURIComponent(
-      formData.subject || `Inquiry from ${formData.name} regarding Senior Backend / AI Role`
-    )
-    const body = encodeURIComponent(
-      `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
-    )
-    setTimeout(() => {
-      window.location.href = `mailto:patilsammed022@gmail.com?subject=${subject}&body=${body}`
-    }, 600)
-  }
-
   return (
-    <section id="contact" className="py-16 md:py-24 border-b border-zinc-800/60">
+    <section id="contact" className="py-16 md:py-24 border-b border-white/[0.06]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex items-center gap-3 mb-10">
-          <span className="font-mono text-xs text-zinc-500 uppercase tracking-widest">07. Direct Contact</span>
-          <div className="h-[1px] flex-1 bg-zinc-800" />
+          <span className="font-mono text-xs text-zinc-500 uppercase tracking-widest">08. Direct Contact</span>
+          <div className="h-[1px] flex-1 bg-white/[0.08]" />
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Left Column: Direct Coordinates (Span 5) */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className="lg:col-span-5 space-y-5 flex flex-col justify-between">
             <div>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-                Get In Touch
+              <h2 className="text-2xl sm:text-3xl font-bold text-linear-heading tracking-tight">
+                Let&apos;s Connect
               </h2>
               <p className="text-sm text-zinc-400 mt-2 leading-relaxed">
-                I am actively considering Senior Python, Backend, and AI Engineering roles. Whether you have an open position, an architecture problem, or an engineering inquiry, feel free to reach out directly.
+                Open to <strong className="text-zinc-200">Python Backend</strong> and <strong className="text-purple-300">GenAI / LLM</strong> opportunities. Reach out directly or book a 30-minute call.
               </p>
             </div>
 
             <div className="space-y-3">
               {/* Email */}
-              <div className="p-4 rounded-xl bg-zinc-900/40 border border-zinc-800 flex items-center justify-between">
+              <div className="p-4 rounded-2xl linear-card flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="p-2.5 rounded-lg bg-zinc-800 text-zinc-300">
+                  <div className="p-2.5 rounded-xl bg-purple-500/15 border border-purple-500/30 text-purple-300">
                     <FaEnvelope />
                   </div>
                   <div>
-                    <div className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider">Email Address</div>
-                    <div className="text-sm font-bold text-white select-all">patilsammed022@gmail.com</div>
+                    <div className="text-[10px] font-mono text-zinc-400 uppercase tracking-wider">Email Address</div>
+                    <a
+                      href="mailto:patilsammed022@gmail.com"
+                      className="text-sm font-bold text-white hover:text-purple-300 transition-colors select-all"
+                    >
+                      patilsammed022@gmail.com
+                    </a>
                   </div>
                 </div>
                 <button
                   onClick={() => handleCopy('patilsammed022@gmail.com', 'email')}
-                  className="p-2 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-400 hover:text-white transition-colors cursor-pointer"
+                  className="p-2 rounded-lg bg-white/[0.05] hover:bg-white/10 text-zinc-400 hover:text-white transition-colors cursor-pointer"
                   title="Copy Email Address"
                 >
                   {copiedEmail ? <FaCheck className="text-emerald-400 text-xs" /> : <FaCopy className="text-xs" />}
@@ -86,19 +77,24 @@ export default function ProfessionalContact() {
               </div>
 
               {/* Phone */}
-              <div className="p-4 rounded-xl bg-zinc-900/40 border border-zinc-800 flex items-center justify-between">
+              <div className="p-4 rounded-2xl linear-card flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <div className="p-2.5 rounded-lg bg-zinc-800 text-emerald-400">
+                  <div className="p-2.5 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300">
                     <FaPhoneAlt />
                   </div>
                   <div>
-                    <div className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider">Phone / WhatsApp</div>
-                    <div className="text-sm font-bold text-white select-all">+91 8296257820</div>
+                    <div className="text-[10px] font-mono text-zinc-400 uppercase tracking-wider">Phone / WhatsApp</div>
+                    <a
+                      href="tel:+918296257820"
+                      className="text-sm font-bold text-white hover:text-emerald-300 transition-colors select-all"
+                    >
+                      +91 8296257820
+                    </a>
                   </div>
                 </div>
                 <button
                   onClick={() => handleCopy('+918296257820', 'phone')}
-                  className="p-2 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-400 hover:text-white transition-colors cursor-pointer"
+                  className="p-2 rounded-lg bg-white/[0.05] hover:bg-white/10 text-zinc-400 hover:text-white transition-colors cursor-pointer"
                   title="Copy Phone Number"
                 >
                   {copiedPhone ? <FaCheck className="text-emerald-400 text-xs" /> : <FaCopy className="text-xs" />}
@@ -106,25 +102,25 @@ export default function ProfessionalContact() {
               </div>
 
               {/* Location */}
-              <div className="p-4 rounded-xl bg-zinc-900/40 border border-zinc-800 flex items-center gap-3">
-                <div className="p-2.5 rounded-lg bg-zinc-800 text-rose-400">
+              <div className="p-4 rounded-2xl linear-card flex items-center gap-3">
+                <div className="p-2.5 rounded-xl bg-cyan-500/15 border border-cyan-500/30 text-cyan-300">
                   <FaMapMarkerAlt />
                 </div>
                 <div>
-                  <div className="text-[10px] font-mono text-zinc-500 uppercase tracking-wider">Location</div>
+                  <div className="text-[10px] font-mono text-zinc-400 uppercase tracking-wider">Location</div>
                   <div className="text-sm font-bold text-white">Bangalore, Karnataka, India</div>
-                  <div className="text-xs text-zinc-400">Open to On-site, Hybrid, and Remote</div>
+                  <div className="text-xs text-zinc-400">Open to On-site, Hybrid &amp; Remote</div>
                 </div>
               </div>
             </div>
 
             {/* Social Links */}
-            <div className="flex items-center gap-3 pt-2">
+            <div className="flex items-center gap-3">
               <a
                 href="https://linkedin.com/in/sammed-patil-dev/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 p-3 rounded-xl bg-zinc-900/60 border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-800/80 transition-all flex items-center justify-center gap-2 text-xs font-mono font-semibold text-zinc-200 hover:text-white"
+                className="flex-1 p-3.5 rounded-2xl linear-card flex items-center justify-center gap-2 text-xs font-mono font-semibold text-zinc-200 hover:text-blue-300"
               >
                 <FaLinkedin className="text-blue-400 text-base" />
                 <span>LinkedIn</span>
@@ -134,99 +130,93 @@ export default function ProfessionalContact() {
                 href="https://github.com/sammedpatildev"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 p-3 rounded-xl bg-zinc-900/60 border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-800/80 transition-all flex items-center justify-center gap-2 text-xs font-mono font-semibold text-zinc-200 hover:text-white"
+                className="flex-1 p-3.5 rounded-2xl linear-card flex items-center justify-center gap-2 text-xs font-mono font-semibold text-zinc-200 hover:text-white"
               >
-                <FaGithub className="text-base" />
+                <FaGithub className="text-purple-300 text-base" />
                 <span>GitHub</span>
               </a>
             </div>
           </div>
 
-          {/* Right Column: Contact Message Form (Span 7) */}
-          <div className="lg:col-span-7 bg-zinc-900/30 border border-zinc-800 rounded-2xl p-6 sm:p-8">
-            <h3 className="text-base font-bold text-white mb-1">Send a Message</h3>
-            <p className="text-xs text-zinc-400 mb-6">
-              Fill in your details below to dispatch an inquiry directly to my inbox.
-            </p>
+          {/* Right Column: Attractive Cal.com Scheduling Spotlight (Span 7) */}
+          <div className="lg:col-span-7 linear-card rounded-3xl p-6 sm:p-9 relative overflow-hidden border-t-2 border-t-emerald-400/60 flex flex-col justify-between">
+            {/* Vibrant Ambient Glow */}
+            <div className="absolute -top-24 -right-24 w-80 h-80 bg-gradient-to-br from-emerald-500/20 via-cyan-500/15 to-purple-500/20 rounded-full blur-3xl pointer-events-none" />
+            <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-purple-500/10 rounded-full blur-3xl pointer-events-none" />
 
-            {sent ? (
-              <div className="p-8 text-center bg-zinc-900/60 border border-emerald-500/30 rounded-xl space-y-3">
-                <div className="w-12 h-12 rounded-full bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl mx-auto">
-                  <FaCheck />
-                </div>
-                <h4 className="text-base font-bold text-white">Inquiry Prepared</h4>
-                <p className="text-xs text-zinc-400 max-w-md mx-auto">
-                  Opening your default mail client to dispatch your message to <strong>patilsammed022@gmail.com</strong>...
+            <div className="relative z-10 space-y-5">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-mono">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                <span>Instant Calendar Booking</span>
+              </div>
+
+              <div>
+                <h3 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                  Book a 30-Min Intro or Technical Call
+                </h3>
+                <p className="text-sm text-zinc-300 mt-2.5 leading-relaxed max-w-xl">
+                  Skip the back-and-forth emails. Pick a convenient slot on my Cal.com calendar to discuss <strong className="text-white">Python Backend Engineering</strong>, <strong className="text-purple-300">GenAI / RAG architectures</strong>, or upcoming team roles.
                 </p>
               </div>
-            ) : (
-              <form onSubmit={handleSubmit} className="space-y-4">
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div>
-                    <label className="block text-xs font-mono text-zinc-400 mb-1.5">
-                      Your Name / Organization <span className="text-rose-400">*</span>
-                    </label>
-                    <input
-                      type="text"
-                      required
-                      value={formData.name}
-                      onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      placeholder="e.g. Hiring Manager / Tech Lead"
-                      className="w-full px-3.5 py-2.5 rounded-lg bg-zinc-950 border border-zinc-800 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-zinc-500 transition-colors"
-                    />
-                  </div>
 
+              {/* Meeting Details Chips */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+                <div className="p-3.5 rounded-2xl bg-black/40 border border-white/[0.08] flex items-center gap-3">
+                  <FaClock className="text-cyan-400 text-base shrink-0" />
                   <div>
-                    <label className="block text-xs font-mono text-zinc-400 mb-1.5">
-                      Email Address <span className="text-rose-400">*</span>
-                    </label>
-                    <input
-                      type="email"
-                      required
-                      value={formData.email}
-                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      placeholder="name@company.com"
-                      className="w-full px-3.5 py-2.5 rounded-lg bg-zinc-950 border border-zinc-800 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-zinc-500 transition-colors"
-                    />
+                    <div className="text-[10px] font-mono text-zinc-400 uppercase">Duration</div>
+                    <div className="text-xs font-bold text-white">30 Minutes</div>
                   </div>
                 </div>
 
-                <div>
-                  <label className="block text-xs font-mono text-zinc-400 mb-1.5">
-                    Subject / Role Title
-                  </label>
-                  <input
-                    type="text"
-                    value={formData.subject}
-                    onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                    placeholder="e.g. Senior Backend Engineer Opportunity"
-                    className="w-full px-3.5 py-2.5 rounded-lg bg-zinc-950 border border-zinc-800 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-zinc-500 transition-colors"
-                  />
+                <div className="p-3.5 rounded-2xl bg-black/40 border border-white/[0.08] flex items-center gap-3">
+                  <FaVideo className="text-emerald-400 text-base shrink-0" />
+                  <div>
+                    <div className="text-[10px] font-mono text-zinc-400 uppercase">Platform</div>
+                    <div className="text-xs font-bold text-white">Google Meet</div>
+                  </div>
                 </div>
 
-                <div>
-                  <label className="block text-xs font-mono text-zinc-400 mb-1.5">
-                    Message <span className="text-rose-400">*</span>
-                  </label>
-                  <textarea
-                    required
-                    rows={5}
-                    value={formData.message}
-                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    placeholder="Hi Sammed, we are looking for a Senior Python / Backend Engineer..."
-                    className="w-full px-3.5 py-2.5 rounded-lg bg-zinc-950 border border-zinc-800 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-zinc-500 transition-colors resize-none"
-                  />
+                <div className="p-3.5 rounded-2xl bg-black/40 border border-white/[0.08] flex items-center gap-3">
+                  <FaMapMarkerAlt className="text-purple-400 text-base shrink-0" />
+                  <div>
+                    <div className="text-[10px] font-mono text-zinc-400 uppercase">Timezone</div>
+                    <div className="text-xs font-bold text-white">IST (Asia/Kolkata)</div>
+                  </div>
                 </div>
+              </div>
+            </div>
 
-                <button
-                  type="submit"
-                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg bg-zinc-100 hover:bg-white text-zinc-950 font-semibold font-mono text-xs sm:text-sm transition-all cursor-pointer shadow-sm"
-                >
-                  <FaPaperPlane className="text-xs text-zinc-700" />
-                  <span>Send Message</span>
-                </button>
-              </form>
-            )}
+            {/* Action Buttons */}
+            <div className="relative z-10 pt-7 mt-7 border-t border-white/[0.08] flex flex-wrap items-center gap-3">
+              <a
+                href="https://cal.com/sammed-patil-q8wwwl/30min"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 hover:brightness-110 text-zinc-950 font-bold font-mono text-xs sm:text-sm transition-all shadow-[0_6px_24px_rgba(16,185,129,0.3)]"
+              >
+                <FaCalendarCheck className="text-sm" />
+                <span>Schedule Call on Cal.com</span>
+                <FaExternalLinkAlt className="text-[11px]" />
+              </a>
+
+              <a
+                href="mailto:patilsammed022@gmail.com?subject=Python%20Backend%20%2F%20GenAI%20Role%20Inquiry"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-white font-mono text-xs sm:text-sm transition-all"
+              >
+                <FaEnvelope className="text-purple-300 text-xs" />
+                <span>Email Directly</span>
+              </a>
+
+              <a
+                href="/Sammed_Patil_Resume.pdf"
+                download="Sammed_Patil_Resume.pdf"
+                className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white/[0.04] hover:bg-white/[0.1] border border-white/10 text-zinc-200 hover:text-white font-mono text-xs sm:text-sm transition-all"
+              >
+                <FaDownload className="text-cyan-300 text-xs" />
+                <span>Resume PDF</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>

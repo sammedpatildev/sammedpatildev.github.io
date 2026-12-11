@@ -2,14 +2,14 @@ import { FaAward, FaGraduationCap, FaCalendarAlt, FaMapMarkerAlt, FaGlobe, FaChe
 
 export default function ProfessionalCertificationsEducation() {
   return (
-    <section id="education" className="py-16 md:py-24 border-b border-zinc-800/60">
+    <section id="education" className="py-16 md:py-24 border-b border-white/[0.06]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex items-center gap-3 mb-10">
           <span className="font-mono text-xs text-zinc-500 uppercase tracking-widest">
-            05. Certifications & Education
+            06. Certifications & Education
           </span>
-          <div className="h-[1px] flex-1 bg-zinc-800" />
+          <div className="h-[1px] flex-1 bg-white/[0.08]" />
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -21,7 +21,7 @@ export default function ProfessionalCertificationsEducation() {
             </h3>
 
             {/* AWS SAA-C03 */}
-            <div className="p-5 rounded-2xl bg-zinc-900/40 border border-zinc-800 space-y-2">
+            <div className="p-5 rounded-2xl linear-card space-y-2">
               <div className="flex items-center justify-between">
                 <span className="text-[10px] font-mono font-bold px-2.5 py-0.5 rounded bg-amber-500/10 border border-amber-500/30 text-amber-400">
                   AWS CLOUD CERTIFICATION
@@ -37,7 +37,7 @@ export default function ProfessionalCertificationsEducation() {
             </div>
 
             {/* AWS CLF-C02 */}
-            <div className="p-5 rounded-2xl bg-zinc-900/40 border border-zinc-800 space-y-2">
+            <div className="p-5 rounded-2xl linear-card space-y-2">
               <div className="flex items-center justify-between">
                 <span className="text-[10px] font-mono font-bold px-2.5 py-0.5 rounded bg-zinc-800 text-zinc-300 border border-zinc-700/50">
                   AWS CLOUD CERTIFICATION
@@ -53,7 +53,7 @@ export default function ProfessionalCertificationsEducation() {
             </div>
 
             {/* Building AI Agents & Chatbots with LangGraph */}
-            <div className="p-5 rounded-2xl bg-zinc-900/40 border border-zinc-800 space-y-2">
+            <div className="p-5 rounded-2xl linear-card space-y-2">
               <div className="flex items-center justify-between">
                 <span className="text-[10px] font-mono font-bold px-2.5 py-0.5 rounded bg-purple-500/10 border border-purple-500/30 text-purple-300">
                   AI & AGENT ENGINEERING
@@ -68,7 +68,7 @@ export default function ProfessionalCertificationsEducation() {
             </div>
 
             {/* Prompt Engineering for Generative AI */}
-            <div className="p-5 rounded-2xl bg-zinc-900/40 border border-zinc-800 space-y-2">
+            <div className="p-5 rounded-2xl linear-card space-y-2">
               <div className="flex items-center justify-between">
                 <span className="text-[10px] font-mono font-bold px-2.5 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/30 text-cyan-300">
                   GENERATIVE AI
@@ -92,7 +92,7 @@ export default function ProfessionalCertificationsEducation() {
               </h3>
 
               {/* MCA */}
-              <div className="p-5 rounded-2xl bg-zinc-900/40 border border-zinc-800 space-y-2.5">
+              <div className="p-5 rounded-2xl linear-card space-y-2.5">
                 <div className="flex items-center justify-between">
                   <span className="text-[10px] font-mono font-bold px-2.5 py-0.5 rounded bg-purple-500/10 border border-purple-500/30 text-purple-300">
                     POSTGRADUATE DEGREE
@@ -116,7 +116,7 @@ export default function ProfessionalCertificationsEducation() {
               </div>
 
               {/* BCA */}
-              <div className="p-5 rounded-2xl bg-zinc-900/40 border border-zinc-800 space-y-2.5">
+              <div className="p-5 rounded-2xl linear-card space-y-2.5">
                 <div className="flex items-center justify-between">
                   <span className="text-[10px] font-mono font-bold px-2.5 py-0.5 rounded bg-zinc-800 text-zinc-300 border border-zinc-700/50">
                     UNDERGRADUATE DEGREE

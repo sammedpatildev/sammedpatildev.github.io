@@ -1,4 +1,4 @@
-import { FaCheckCircle, FaGraduationCap, FaAward, FaServer, FaGlobe } from 'react-icons/fa'
+import { FaCheckCircle, FaServer } from 'react-icons/fa'
 
 export default function ProfessionalAbout() {
   return (
@@ -17,23 +17,23 @@ export default function ProfessionalAbout() {
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-300 text-xs font-mono mb-4">
                 <span className="w-1.5 h-1.5 rounded-full bg-purple-400" />
-                <span>Backend Architecture & Systems</span>
+                <span>Backend Architecture & GenAI / LLM Systems</span>
               </div>
 
               <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-4 font-sans">
-                Designing, scaling, and deploying resilient web architectures & autonomous AI pipelines.
+                Building scalable Python backends, distributed task pipelines, and Generative AI / LLM workflows.
               </h2>
 
               <p className="mb-3">
-                I am a <strong className="text-white">Senior Python / Backend Engineer</strong> with over <strong className="text-white">4+ years of production experience</strong> designing, scaling, and deploying high-availability microservices using <strong className="text-white font-mono">Python, Django, DRF, PostgreSQL, and AWS</strong>.
+                I am a <strong className="text-white">Python Backend Engineer</strong> with <strong className="text-white">4.5+ years of professional experience</strong> building, maintaining, and optimizing backend systems using <strong className="text-white font-mono">Python, Django, DRF, FastAPI, PostgreSQL, and Redis</strong>.
               </p>
 
               <p className="mb-3 text-zinc-400">
-                As an <strong className="text-zinc-200">AWS Certified Solutions Architect</strong> with proven end-to-end platform ownership at <strong className="text-zinc-200">AimedAt Solutions PVT LTD</strong>, I lead system architecture from initial requirements to production deployment across mission-critical platforms: <strong className="text-white">RoninFC</strong> (combat sports & athlete management), <strong className="text-white">MHealth</strong> (maternal healthcare platform), <strong className="text-white">CMDC</strong> (cloud domain reseller platform), and the <strong className="text-white">Indina E-Commerce Platform</strong>.
+                At <strong className="text-zinc-200">AimedAt Solutions PVT LTD</strong>, I have owned backend architecture, database modeling, ORM query optimization, Celery/Redis async queues, Razorpay payment webhooks, and AWS EC2/S3 deployments across production platforms including <strong className="text-white">RoninFC</strong>, <strong className="text-white">MHealth</strong>, <strong className="text-white">Indina</strong>, and <strong className="text-white">CMDC</strong>.
               </p>
 
               <p className="text-zinc-400">
-                My backend performance engineering has consistently delivered measurable results: tuning PostgreSQL queries and ORM relationships to slash <strong className="text-emerald-400 font-mono">p99 response times from 1.2s to &lt;180ms</strong> across high-traffic endpoints, and offloading heavy background workloads to <strong className="text-cyan-400 font-mono">Celery & Redis</strong> to reduce main-thread latency by <strong className="text-emerald-400 font-mono">40%</strong>.
+                On the AI engineering side, I integrate <strong className="text-purple-300">OpenAI and Google Gemini APIs</strong> into backend services, applying prompt engineering, <strong className="text-cyan-400 font-mono">Retrieval-Augmented Generation (RAG)</strong>, embeddings, vector databases, semantic search, and <strong className="text-white font-mono">LangGraph / MCP</strong> agent workflows.
               </p>
             </div>
 
@@ -41,89 +41,96 @@ export default function ProfessionalAbout() {
             <div className="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-mono text-zinc-300 border-t border-white/[0.08]">
               <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white/[0.02] border border-white/5">
                 <FaCheckCircle className="text-emerald-400 flex-shrink-0" />
-                <span>REST API Architecture (DRF/FastAPI)</span>
+                <span>REST APIs (Django, DRF, FastAPI)</span>
               </div>
               <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white/[0.02] border border-white/5">
                 <FaCheckCircle className="text-emerald-400 flex-shrink-0" />
-                <span>PostgreSQL ORM & Index Tuning</span>
+                <span>GenAI, LLM APIs, RAG & Vector DBs</span>
               </div>
               <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white/[0.02] border border-white/5">
                 <FaCheckCircle className="text-emerald-400 flex-shrink-0" />
-                <span>Async Task Queues (Celery/Redis)</span>
+                <span>Async Processing (Celery & Redis)</span>
               </div>
               <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white/[0.02] border border-white/5">
                 <FaCheckCircle className="text-emerald-400 flex-shrink-0" />
-                <span>AWS Cloud & Docker CI/CD (99.9%)</span>
+                <span>AWS (EC2, S3) & Docker CI/CD</span>
               </div>
             </div>
           </div>
 
-          {/* At-A-Glance Info Card (Span 5) */}
-          <div className="lg:col-span-5 linear-card p-6 sm:p-7 rounded-3xl space-y-6 flex flex-col justify-between">
-            <div>
-              <h3 className="text-xs font-mono font-bold uppercase tracking-widest text-zinc-400 flex items-center gap-2 mb-4">
-                <FaServer className="text-purple-400" />
-                <span>Resume Fast Facts</span>
-              </h3>
-
-              <div className="space-y-3 text-xs sm:text-sm">
-                <div className="flex justify-between items-start pb-2.5 border-b border-white/[0.06]">
-                  <span className="text-zinc-500 font-mono">Role</span>
-                  <span className="text-white font-semibold text-right">Senior Python / Backend Engineer</span>
-                </div>
-
-                <div className="flex justify-between items-start pb-2.5 border-b border-white/[0.06]">
-                  <span className="text-zinc-500 font-mono">Experience</span>
-                  <span className="text-emerald-400 font-mono font-bold">4+ Years (03/2022 - Present)</span>
-                </div>
-
-                <div className="flex justify-between items-start pb-2.5 border-b border-white/[0.06]">
-                  <span className="text-zinc-500 font-mono">Location</span>
-                  <span className="text-zinc-200 text-right">Bangalore, Karnataka, India</span>
-                </div>
-
-                <div className="flex justify-between items-start pb-2.5 border-b border-white/[0.06]">
-                  <span className="text-zinc-500 font-mono">Phone</span>
-                  <span className="text-zinc-200 font-mono text-right">+91 8296257820</span>
-                </div>
-
-                <div className="flex justify-between items-start pb-2.5 border-b border-white/[0.06]">
-                  <span className="text-zinc-500 font-mono">Certifications</span>
-                  <span className="text-amber-400 font-mono text-right flex items-center gap-1">
-                    <FaAward /> AWS SAA-C03 & CLF-C02
-                  </span>
-                </div>
-
-                <div className="flex justify-between items-start pb-2.5 border-b border-white/[0.06]">
-                  <span className="text-zinc-500 font-mono">Education</span>
-                  <span className="text-zinc-200 text-right flex items-center gap-1">
-                    <FaGraduationCap /> MCA (2021) • BCA (2019)
-                  </span>
-                </div>
-
-                <div className="flex justify-between items-start">
-                  <span className="text-zinc-500 font-mono">Languages</span>
-                  <span className="text-zinc-300 text-right flex items-center gap-1 font-mono text-xs">
-                    <FaGlobe className="text-emerald-400 text-xs" /> English, Kannada, Hindi, Marathi
-                  </span>
-                </div>
+          {/* At-A-Glance Interactive Python & GenAI Profile Terminal (Span 5) */}
+          <div className="lg:col-span-5 linear-card rounded-3xl overflow-hidden flex flex-col justify-between border-t-2 border-t-cyan-400/50">
+            {/* Terminal Title Bar */}
+            <div className="px-5 py-3.5 bg-black/40 border-b border-white/[0.08] flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <span className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
+                <span className="w-2.5 h-2.5 rounded-full bg-amber-400/80" />
+                <span className="w-2.5 h-2.5 rounded-full bg-emerald-400/80" />
+                <span className="ml-2 text-[11px] font-mono text-zinc-400">
+                  sammed_profile.py
+                </span>
               </div>
+              <span className="text-[10px] font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded-full">
+                Python 3.12 • GenAI
+              </span>
             </div>
 
-            {/* Core Tech Stack Summary */}
-            <div className="pt-3 border-t border-white/[0.08]">
-              <div className="text-[11px] font-mono text-zinc-500 uppercase tracking-wider mb-2.5">
-                Core Production Technologies
+            <div className="p-6 sm:p-7 space-y-5 flex-1 flex flex-col justify-between">
+              {/* Pythonic JSON / Dict Profile */}
+              <div className="p-4 rounded-2xl bg-black/50 border border-white/[0.06] font-mono text-xs leading-relaxed overflow-x-auto">
+                <div>
+                  <span className="text-purple-400">engineer</span>{' '}
+                  <span className="text-zinc-500">=</span>{' '}
+                  <span className="text-zinc-400">{'{'}</span>
+                </div>
+                <div className="pl-4">
+                  <span className="text-cyan-300">"role"</span>:{' '}
+                  <span className="text-emerald-300">"Python Backend Engineer"</span>,
+                </div>
+                <div className="pl-4">
+                  <span className="text-cyan-300">"experience"</span>:{' '}
+                  <span className="text-amber-300">"4.5+ years (03/2022–Present)"</span>,
+                </div>
+                <div className="pl-4">
+                  <span className="text-cyan-300">"location"</span>:{' '}
+                  <span className="text-emerald-300">"Bangalore, India"</span>,
+                </div>
+                <div className="pl-4">
+                  <span className="text-cyan-300">"certifications"</span>:{' '}
+                  <span className="text-zinc-400">[</span>
+                  <span className="text-emerald-300">"AWS SAA-C03"</span>,{' '}
+                  <span className="text-emerald-300">"LangGraph"</span>
+                  <span className="text-zinc-400">]</span>,
+                </div>
+                <div className="pl-4">
+                  <span className="text-cyan-300">"education"</span>:{' '}
+                  <span className="text-emerald-300">"MCA (2021) • BCA (2019)"</span>,
+                </div>
+                <div className="pl-4">
+                  <span className="text-cyan-300">"languages"</span>:{' '}
+                  <span className="text-emerald-300">"EN, KN, HI, MR"</span>,
+                </div>
+                <div>
+                  <span className="text-zinc-400">{'}'}</span>
+                </div>
               </div>
-              <div className="flex flex-wrap gap-1.5 font-mono text-xs">
-                {['Python', 'Django', 'DRF', 'FastAPI', 'PostgreSQL', 'Celery', 'Redis', 'AWS (EC2, S3)', 'Docker', 'LangGraph', 'RAG', 'JWT/RBAC'].map((tech) => (
-                  <span
-                    key={tech}
-                    className="px-2.5 py-1 rounded-lg bg-white/[0.03] text-zinc-300 border border-white/[0.08]"
-                  >
-                    {tech}
-                  </span>
-                ))}
+
+              {/* Core Tech Stack Summary */}
+              <div className="pt-2 border-t border-white/[0.08]">
+                <div className="text-[11px] font-mono text-zinc-400 uppercase tracking-wider mb-2.5 flex items-center gap-2">
+                  <FaServer className="text-purple-400" />
+                  <span>Core Backend &amp; GenAI Stack</span>
+                </div>
+                <div className="flex flex-wrap gap-1.5 font-mono text-xs">
+                  {['Python', 'Django', 'DRF', 'FastAPI', 'PostgreSQL', 'Celery', 'Redis', 'OpenAI API', 'Gemini API', 'RAG', 'Vector DBs', 'AWS (EC2, S3)', 'Docker'].map((tech) => (
+                    <span
+                      key={tech}
+                      className="px-2.5 py-1 rounded-lg bg-white/[0.04] hover:bg-purple-500/15 text-zinc-200 border border-white/[0.08] hover:border-purple-400/30 transition-colors"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
           </div>

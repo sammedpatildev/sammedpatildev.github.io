@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { FaArrowUp, FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa'
+import { FaArrowUp, FaGithub, FaLinkedin, FaEnvelope, FaCalendarCheck } from 'react-icons/fa'
 
 export default function ProfessionalFooter() {
   const [currentTime, setCurrentTime] = useState('')
@@ -27,16 +27,25 @@ export default function ProfessionalFooter() {
   }
 
   return (
-    <footer className="py-12 bg-black text-zinc-400 text-xs font-mono">
+    <footer className="py-12 bg-[#05060f]/90 border-t border-white/[0.06] text-zinc-400 text-xs font-mono">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-zinc-900">
           <div>
             <div className="font-bold text-white text-sm">Sammed Patil</div>
-            <div className="text-zinc-500 text-[11px] mt-0.5">Senior Python / Backend & AI Engineer</div>
+            <div className="text-zinc-500 text-[11px] mt-0.5">Python Backend Engineer</div>
           </div>
 
           {/* Social Links */}
           <div className="flex items-center gap-5">
+            <a
+              href="https://cal.com/sammed-patil-q8wwwl/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-emerald-400 hover:text-emerald-300 transition-colors flex items-center gap-1.5"
+            >
+              <FaCalendarCheck />
+              <span>Book a Call</span>
+            </a>
             <a
               href="https://github.com/sammedpatildev"
               target="_blank"
