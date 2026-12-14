@@ -1,4 +1,5 @@
 import { FaGithub, FaExternalLinkAlt, FaCheck } from 'react-icons/fa'
+import { RevealSection, StaggerGrid, StaggerItem } from './MotionPrimitives'
 
 interface ProjectItem {
   title: string
@@ -75,7 +76,7 @@ const PROJECTS_DATA: ProjectItem[] = [
 export default function ProfessionalProjects() {
   return (
     <section id="projects" className="py-16 md:py-24 border-b border-white/[0.06]">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <RevealSection className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex items-center gap-3 mb-10">
           <span className="font-mono text-xs text-zinc-500 uppercase tracking-widest">
@@ -84,9 +85,9 @@ export default function ProfessionalProjects() {
           <div className="h-[1px] flex-1 bg-white/[0.08]" />
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <StaggerGrid className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {PROJECTS_DATA.map((proj, index) => (
-            <div
+            <StaggerItem
               key={proj.title}
               className={`p-6 sm:p-7 rounded-2xl linear-card flex flex-col justify-between ${
                 index === 0 ? 'md:col-span-2 border-t-2 border-t-purple-400/60' : 'border-t border-t-white/10'
@@ -152,10 +153,10 @@ export default function ProfessionalProjects() {
                   </a>
                 </div>
               </div>
-            </div>
+            </StaggerItem>
           ))}
-        </div>
-      </div>
+        </StaggerGrid>
+      </RevealSection>
     </section>
   )
 }

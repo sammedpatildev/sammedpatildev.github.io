@@ -39,6 +39,13 @@
     color: #ffffff;
   }
 
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 2px;
+    border-radius: 0.5rem;
+  }
+
   ::-webkit-scrollbar {
     width: 6px;
   }

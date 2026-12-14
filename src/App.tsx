@@ -1,3 +1,5 @@
+import { MotionConfig } from 'framer-motion'
+import { ScrollProgressBar } from './components/professional/MotionPrimitives'
 import ProfessionalNavbar from './components/professional/Navbar'
 import ProfessionalHero from './components/professional/Hero'
 import ProfessionalAbout from './components/professional/About'
@@ -12,7 +14,9 @@ import ProfessionalFooter from './components/professional/Footer'
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-[#070812] text-zinc-100 selection:bg-violet-500/30 selection:text-white font-sans antialiased relative">
+    <MotionConfig reducedMotion="user">
+      <div className="min-h-screen bg-[#070812] text-zinc-100 selection:bg-violet-500/30 selection:text-white font-sans antialiased relative">
+        <ScrollProgressBar />
       {/* Rich Midnight Aurora ambient mesh + dot matrix */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-linear-grid">
         <div className="absolute -top-[16%] left-[15%] w-[900px] h-[620px] bg-[radial-gradient(ellipse_at_center,rgba(124,58,237,0.32),rgba(79,70,229,0.12)_50%,transparent_72%)]" />
@@ -57,5 +61,6 @@ export default function App() {
         <ProfessionalFooter />
       </div>
     </div>
+    </MotionConfig>
   )
 }

@@ -1,3 +1,5 @@
+import { motion } from 'framer-motion'
+import { StaggerGrid, StaggerItem } from './MotionPrimitives'
 import {
   FaDownload,
   FaArrowRight,
@@ -16,7 +18,12 @@ export default function ProfessionalHero() {
         {/* Main 2-Column Hero Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-12">
           {/* Left Column: Text & Executive Information (Span 7) */}
-          <div className="lg:col-span-7 space-y-6">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
+            className="lg:col-span-7 space-y-6"
+          >
             {/* Availability Badge */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-500/15 border border-violet-400/35 text-violet-200 text-xs font-mono shadow-[0_0_24px_rgba(139,92,246,0.22)]">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -91,10 +98,15 @@ export default function ProfessionalHero() {
                 <FaArrowRight className="text-xs text-zinc-400" />
               </a>
             </div>
-          </div>
+          </motion.div>
 
           {/* Right Column: Prominent Portfolio Portrait (Span 5) */}
-          <div className="lg:col-span-5 flex justify-center lg:justify-end">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.96, y: 18 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
+            className="lg:col-span-5 flex justify-center lg:justify-end"
+          >
             <div className="relative w-full max-w-[340px] sm:max-w-[380px]">
               {/* Aurora Outer Glow Backlight */}
               <div className="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-violet-500/35 via-cyan-400/20 to-emerald-400/35 blur-2xl opacity-85 pointer-events-none" />
@@ -154,35 +166,35 @@ export default function ProfessionalHero() {
                 </div>
               </div>
             </div>
-          </div>
+          </motion.div>
         </div>
 
         {/* Key Engineering Highlights */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 pt-8 border-t border-white/[0.08]">
-          <div className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-purple-400/60">
+        <StaggerGrid className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 pt-8 border-t border-white/[0.08]">
+          <StaggerItem className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-purple-400/60">
             <div className="text-2xl sm:text-3xl font-extrabold font-mono text-white">4.5+ Years</div>
             <div className="text-xs font-semibold text-zinc-200 mt-1">Backend Engineering</div>
             <div className="text-[11px] text-zinc-400 font-mono mt-0.5">Python • Django • DRF • FastAPI</div>
-          </div>
+          </StaggerItem>
 
-          <div className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-pink-400/60">
+          <StaggerItem className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-pink-400/60">
             <div className="text-2xl sm:text-3xl font-extrabold font-mono text-purple-300">GenAI & LLM</div>
             <div className="text-xs font-semibold text-zinc-200 mt-1">RAG & AI Workflows</div>
             <div className="text-[11px] text-zinc-400 font-mono mt-0.5">OpenAI • Gemini • Vector DBs</div>
-          </div>
+          </StaggerItem>
 
-          <div className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-cyan-400/60">
+          <StaggerItem className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-cyan-400/60">
             <div className="text-2xl sm:text-3xl font-extrabold font-mono text-cyan-300">Async & Scale</div>
             <div className="text-xs font-semibold text-zinc-200 mt-1">Distributed Task Queues</div>
             <div className="text-[11px] text-zinc-400 font-mono mt-0.5">Celery • Redis • ORM Indexing</div>
-          </div>
+          </StaggerItem>
 
-          <div className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-emerald-400/60">
+          <StaggerItem className="p-4 sm:p-5 rounded-2xl linear-card border-t-2 border-t-emerald-400/60">
             <div className="text-2xl sm:text-3xl font-extrabold font-mono text-emerald-300">AWS & Docker</div>
             <div className="text-xs font-semibold text-zinc-200 mt-1">Cloud & CI/CD Delivery</div>
             <div className="text-[11px] text-zinc-400 font-mono mt-0.5">EC2/S3 • Nginx • Gunicorn</div>
-          </div>
-        </div>
+          </StaggerItem>
+        </StaggerGrid>
       </div>
     </section>
   )

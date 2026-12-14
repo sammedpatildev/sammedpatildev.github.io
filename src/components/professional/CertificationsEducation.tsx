@@ -1,9 +1,10 @@
 import { FaAward, FaGraduationCap, FaCalendarAlt, FaMapMarkerAlt, FaGlobe, FaCheck } from 'react-icons/fa'
+import { RevealSection } from './MotionPrimitives'
 
 export default function ProfessionalCertificationsEducation() {
   return (
     <section id="education" className="py-16 md:py-24 border-b border-white/[0.06]">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <RevealSection className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex items-center gap-3 mb-10">
           <span className="font-mono text-xs text-zinc-500 uppercase tracking-widest">
@@ -160,7 +161,7 @@ export default function ProfessionalCertificationsEducation() {
             </div>
           </div>
         </div>
-      </div>
+      </RevealSection>
     </section>
   )
 }

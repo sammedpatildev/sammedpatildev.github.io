@@ -1,9 +1,10 @@
 import { FaCalendarAlt, FaMapMarkerAlt, FaCheck, FaLayerGroup } from 'react-icons/fa'
+import { RevealSection, StaggerGrid, StaggerItem } from './MotionPrimitives'
 
 export default function ProfessionalExperience() {
   return (
     <section id="experience" className="py-16 md:py-24 border-b border-white/[0.06]">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <RevealSection className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex items-center gap-3 mb-10">
           <span className="font-mono text-xs text-zinc-500 uppercase tracking-widest">
@@ -39,9 +40,9 @@ export default function ProfessionalExperience() {
             </div>
 
             {/* Product Deliverables Grid */}
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <StaggerGrid className="grid grid-cols-1 lg:grid-cols-2 gap-4">
               {/* RoninFC */}
-              <div className="p-5 rounded-2xl linear-card space-y-2.5">
+              <StaggerItem className="p-5 rounded-2xl linear-card space-y-2.5">
                 <div className="flex items-center justify-between">
                   <h4 className="text-sm font-bold text-white font-mono flex items-center gap-2">
                     <FaLayerGroup className="text-purple-400" />
@@ -65,10 +66,10 @@ export default function ProfessionalExperience() {
                     <span>Integrated Razorpay payment gateway with webhook handlers for subscriptions and media management using AWS S3.</span>
                   </div>
                 </div>
-              </div>
+              </StaggerItem>
 
               {/* MHealth */}
-              <div className="p-5 rounded-2xl linear-card space-y-2.5">
+              <StaggerItem className="p-5 rounded-2xl linear-card space-y-2.5">
                 <h4 className="text-sm font-bold text-white font-mono flex items-center gap-2">
                   <FaLayerGroup className="text-rose-400" />
                   <span>MHealth (Healthcare Platform for Pregnant Women)</span>
@@ -87,10 +88,10 @@ export default function ProfessionalExperience() {
                     <span>Built automated reminder task queues using Celery & Redis.</span>
                   </div>
                 </div>
-              </div>
+              </StaggerItem>
 
               {/* CMDC */}
-              <div className="p-5 rounded-2xl linear-card space-y-2.5">
+              <StaggerItem className="p-5 rounded-2xl linear-card space-y-2.5">
                 <h4 className="text-sm font-bold text-white font-mono flex items-center gap-2">
                   <FaLayerGroup className="text-cyan-400" />
                   <span>CMDC (Cloud Hosting & Domain Reseller Platform)</span>
@@ -109,10 +110,10 @@ export default function ProfessionalExperience() {
                     <span>Built background job queues using Celery for automated domain provisioning.</span>
                   </div>
                 </div>
-              </div>
+              </StaggerItem>
 
               {/* Indina E-Commerce */}
-              <div className="p-5 rounded-2xl linear-card space-y-2.5">
+              <StaggerItem className="p-5 rounded-2xl linear-card space-y-2.5">
                 <h4 className="text-sm font-bold text-white font-mono flex items-center gap-2">
                   <FaLayerGroup className="text-amber-400" />
                   <span>Indina E-Commerce Platform</span>
@@ -127,10 +128,10 @@ export default function ProfessionalExperience() {
                     <span>Configured secure authentication APIs (JWT, OTP, RBAC) and third-party payment gateways.</span>
                   </div>
                 </div>
-              </div>
+              </StaggerItem>
 
               {/* GenAI & LLM Integrations */}
-              <div className="p-4 sm:p-5 rounded-xl bg-purple-950/20 border border-purple-500/20 space-y-2.5">
+              <StaggerItem className="p-4 sm:p-5 rounded-xl bg-purple-950/20 border border-purple-500/20 space-y-2.5">
                 <h4 className="text-sm font-bold text-purple-300 font-mono">
                   Generative AI, LLM & Vector Search Integrations
                 </h4>
@@ -148,10 +149,10 @@ export default function ProfessionalExperience() {
                     <span>Worked with vector databases and semantic search concepts for document-based AI applications.</span>
                   </div>
                 </div>
-              </div>
+              </StaggerItem>
 
               {/* Core Platform Engineering & DevOps */}
-              <div className="p-4 sm:p-5 rounded-xl bg-emerald-950/20 border border-emerald-500/20 space-y-2.5">
+              <StaggerItem className="p-4 sm:p-5 rounded-xl bg-emerald-950/20 border border-emerald-500/20 space-y-2.5">
                 <h4 className="text-sm font-bold text-emerald-300 font-mono">
                   Core Backend Engineering, Auth & DevOps (Across All Products)
                 </h4>
@@ -169,8 +170,8 @@ export default function ProfessionalExperience() {
                     <span>Deployed and maintained applications on <strong>AWS (EC2, S3)</strong> using <strong>Docker, Linux, Nginx, Gunicorn</strong>, and CI/CD workflows.</span>
                   </div>
                 </div>
-              </div>
-            </div>
+              </StaggerItem>
+            </StaggerGrid>
 
             {/* Tech Stack Pills */}
             <div className="pt-2">
@@ -187,7 +188,7 @@ export default function ProfessionalExperience() {
             </div>
           </div>
         </div>
-      </div>
+      </RevealSection>
     </section>
   )
 }
